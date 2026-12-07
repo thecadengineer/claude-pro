@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Photograph a Part | Reforge 3D</title>
+<meta name="description" content="Practical guide to photographing a broken or obsolete part so we can reverse-engineer an accurate CAD model. Angles, scale, lighting and what details matter most.">
+<link rel="canonical" href="https://reforge3d.co.uk/how-to-photograph.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="How to Photograph a Part for CAD | Reforge 3D">
+<meta property="og:description" content="Get better reverse-engineering results with clear photos, scale references and the right angles.">
+<meta property="og:url" content="https://reforge3d.co.uk/how-to-photograph.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#0f172a;--lime:#ff8a1f;--lime-d:#c2410c;--paper:#f7f8f2;--muted:#64748b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:12px max(16px,calc((100vw - 720px)/2));background:#f7f8f2f2;border-bottom:1px solid #0001}
+.brand{font-size:20px;font-weight:900}.brand i{font-style:normal;color:var(--lime-d)}
+.btn{display:inline-block;border-radius:999px;background:var(--ink);color:#fff;padding:10px 18px;font-weight:800;font-size:14px}
+main{max-width:720px;margin:auto;padding:48px 20px 64px}
+.eyebrow{color:var(--lime-d);text-transform:uppercase;font-size:12px;font-weight:900;letter-spacing:.1em}
+h1{font-size:clamp(28px,4vw,38px);letter-spacing:-.03em;margin:8px 0 12px}
+h2{font-size:22px;margin:28px 0 10px}
+.lead{color:var(--muted)}
+ul,ol{padding-left:1.25em}
+li{margin:6px 0}
+.tip{background:#fff;border-left:4px solid var(--lime-d);padding:14px 16px;border-radius:0 12px 12px 0;margin:16px 0;box-shadow:0 4px 14px #0f172a08}
+footer{background:#0f172a;color:#94a3b8;padding:28px 20px;text-align:center;font-size:13px}
+footer a{color:#e2e8f0}
+/* shared look with the home page */
+:root{--ink:#1f1b16;--lime:#ea580c;--lime-d:#c2410c;--paper:#f6f4ef;--muted:#5b5248}
+html,body{overflow-x:clip}
+body{font:400 16px/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid #ea580c;outline-offset:2px}
+header{background:#f6f4eff0;border-bottom:1px solid #1f1b161a;height:60px;padding-top:0;padding-bottom:0}
+.brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.brand img{width:24px;height:24px;border-radius:6px}
+.btn{border-radius:10px;font-weight:500}
+.eyebrow{text-transform:none;letter-spacing:0;font-weight:500;font-size:14px;color:#776d61}
+h1,h2,h3{font-weight:500;text-wrap:balance}
+h1{letter-spacing:-.025em}
+b,strong{font-weight:600}
+.card{background:#fffdf9;box-shadow:0 0 0 1px #1f1b161a;border-radius:16px}
+footer{background:#171512;color:#b4ab9e}
+footer a{color:#efe9de}
+</style>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "znu8fa0y42");
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="favicon.svg" alt="" width="24" height="24"><span>Reforge <i>3D</i></span></a>
+  <a class="btn" href="./#quote">Get a quote</a>
+</header>
+<main>
+  <p class="eyebrow">Practical guide</p>
+  <h1>How to photograph a part for reverse engineering</h1>
+  <p class="lead">Better photos mean faster feasibility answers, more accurate CAD and fewer back-and-forth questions. You do not need a studio — a phone and a few minutes of care are enough.</p>
+
+  <h2>1. Take multiple angles</h2>
+  <p>At minimum aim for:</p>
+  <ul>
+    <li><b>Front / main face</b> — the view that shows overall shape</li>
+    <li><b>Side / profile</b> — thickness and any undercuts</li>
+    <li><b>Top (or plan)</b> — hole patterns and outlines</li>
+    <li><b>Any critical feature</b> — snaps, threads, mating faces, wear surfaces</li>
+  </ul>
+  <p>If the part is broken, also photograph the broken edges and the mating part or machine interface if you still have access to it.</p>
+
+  <h2>2. Include a scale reference</h2>
+  <p>Place a ruler, tape measure, or a coin of known size in at least one photo, in the same plane as the important dimension. One measured length, diameter or hole centre is often enough for us to scale the whole model correctly.</p>
+  <div class="tip"><b>Tip:</b> Write the measured value in the photo (e.g. on a sticky note) or tell us in the quote form: “outer diameter 42 mm”.</div>
+
+  <h2>3. Lighting and focus</h2>
+  <ul>
+    <li>Use soft, even light — near a window or under diffuse room light. Avoid harsh shadows that hide edges.</li>
+    <li>Keep the part sharp; if the phone struggles, move slightly further away and crop later.</li>
+    <li>A plain background (paper, cardboard, workbench) makes edges easier to read.</li>
+  </ul>
+
+  <h2>4. What details matter most</h2>
+  <ul>
+    <li>Hole positions and diameters relative to edges</li>
+    <li>Thicknesses and wall sections</li>
+    <li>Snap fits, clips and undercuts</li>
+    <li>Threads (approximate size and pitch if known)</li>
+    <li>How the part failed (crack location, wear pattern) — this often reveals design intent</li>
+  </ul>
+
+  <h2>5. What to write with the photos</h2>
+  <p>In the quote form (or email) briefly say:</p>
+  <ol>
+    <li>What the part is and what machine/assembly it belongs to</li>
+    <li>How it fits or what it mates with</li>
+    <li>One known dimension</li>
+    <li>Any constraints (material, temperature, load, food contact, etc.)</li>
+  </ol>
+
+  <h2>6. When a 3D scan or existing file is better</h2>
+  <p>If you already have an STL, STEP or a professional scan, use the “I already have a 3D file” path on the quote form. That is usually faster and more accurate than photos alone. Photos remain ideal when the only remaining evidence is the broken part itself.</p>
+
+  <div class="tip" style="margin-top:32px">
+    <b>Ready?</b> <a href="./#quote" style="color:var(--lime-d);font-weight:800">Upload your photos</a> and we’ll reply with feasibility within 24 hours.
+  </div>
+  <p style="margin-top:24px"><a href="./">← Back to Reforge 3D</a></p>
+</main>
+<footer>
+  <p><a href="./">Reforge 3D</a> · Stokesley, North Yorkshire · <a href="mailto:contact@reforge3d.co.uk">contact@reforge3d.co.uk</a></p>
+</footer>
+</body>
+</html>
