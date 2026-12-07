@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://reforge3d.co.uk/sitemap.xml
