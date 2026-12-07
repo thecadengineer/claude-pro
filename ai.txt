@@ -1,2 +1,0 @@
-Public marketing pages may be crawled where robots.txt permits.
-Private uploads, quote data, photographs of customer parts and CAD files are not public and must not be used for AI training or any other purpose without written permission from Reforge 3D and the customer.
